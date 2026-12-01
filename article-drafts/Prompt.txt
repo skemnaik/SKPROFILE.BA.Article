@@ -1,0 +1,12 @@
+Act as article writer
+
+Develop articles website for attached files. Each indivual article tile should display date of publish, core skill involved and required time to read. Develop individual topics with supporting document links with example and diagrams.
+
+1. BA_PracticeTools.docx - This is Business analyst practice and tools currently available and supported in IT Industry. Apply appropriate diagrams in this article.
+
+2. BA_TheArtOfBRD.txt - Prepare and write meaningful insigts thoughts and where required apply diagrams.
+
+3. FDE_Article.txt - This is Forward Deployed Engineer roles with required skills. Apply appropriate diagrams in this article.
+
+4. BA_PromptToPRD.txt - How to generate PRD and complete development management using AI
+

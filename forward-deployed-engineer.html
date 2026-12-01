@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Forward Deployed Engineer (FDE) | Suresh Kemnaik</title>
+  <meta name="description" content="In-depth guide to the Forward Deployed Engineer role: 8 essential skills spanning AI Engineering, Enterprise System Design, Multi-Silo Data Plumbing, Air-Gapped Deployment, and Post-Go-Live Stabilization.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%233b82f6'/><text x='50%' y='55%' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='800' font-size='50'>SK</text></svg>">
+</head>
+<body>
+  <div id="reading-progress"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="brand-wrapper">
+        <a href="index.html" style="display:flex; align-items:center; gap:0.75rem; text-decoration:none;">
+          <div class="brand-avatar">SK</div>
+          <div class="brand-text">
+            <span class="brand-name">Suresh Kemnaik</span>
+            <span class="brand-role">Product Architecture & AI Engineering</span>
+          </div>
+        </a>
+      </div>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html#articles" class="nav-link active">Articles</a></li>
+          <li><a href="index.html#toolkits" class="nav-link">Toolkits</a></li>
+          <li><a href="index.html#skills-matrix" class="nav-link">Competencies</a></li>
+          <li><a href="index.html#author" class="nav-link">About Author</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Light/Dark Theme">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <button class="mobile-menu-btn" aria-label="Open Navigation">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="article-page-container">
+    <!-- Main Content Area -->
+    <main class="article-main-content">
+      <nav class="article-breadcrumbs">
+        <a href="index.html">Home</a> &rsaquo;
+        <a href="index.html#articles">Articles</a> &rsaquo;
+        <span>Forward Deployed Engineer (FDE)</span>
+      </nav>
+
+      <header class="article-header">
+        <div class="article-header-meta">
+          <span class="meta-publish-date">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            Published: 09-Nov-2026
+          </span>
+          <span class="meta-read-time">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+            10 min read
+          </span>
+          <span class="meta-core-skill">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            Core Skill: AI Engineering, System Design & Enterprise Delivery
+          </span>
+        </div>
+
+        <h1 class="article-full-title">The Forward Deployed Engineer (FDE): The Elite Bridge Between AI Prototypes & Enterprise Production</h1>
+
+        <div class="article-author-byline">
+          <div class="byline-avatar">SK</div>
+          <div>
+            <strong>Suresh Kemnaik</strong> &bull; Forward Deployed AI Solutions Architect
+          </div>
+        </div>
+      </header>
+
+      <div class="article-body">
+        <div class="callout callout-info">
+          <div class="callout-icon">🚀</div>
+          <div class="callout-content">
+            <div class="callout-title">The AI Production Chasm</div>
+            In the modern era of Large Language Models, demonstrating a prototype in a Jupyter notebook takes an afternoon. Getting that same prototype to function reliably inside an enterprise—behind firewalled VPCs, integrated with SAP CRM, respecting row-level RBAC, and passing SOC 2 Type II audits—takes months. The <strong>Forward Deployed Engineer (FDE)</strong> is the elite hybrid professional who closes this chasm.
+          </div>
+        </div>
+
+        <h2 id="what-is-fde">1. What is a Forward Deployed Engineer?</h2>
+        <p>
+          Originally pioneered by Palantir and now the most critical role in enterprise AI delivery, the Forward Deployed Engineer embeds directly within client organizations. An FDE is not a pure salesperson, nor an isolated backend developer. They are a multi-disciplinary powerhouse: <strong>50% Senior AI Architect, 30% Enterprise Systems Integrator, and 20% Strategic Business Consultant</strong>.
+        </p>
+
+        <!-- Diagram 1: 8-Skill Radar Matrix -->
+        <div class="diagram-container">
+          <div class="diagram-header">
+            <div class="diagram-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              Figure 1: The 8 Core Skills of the Forward Deployed Engineer
+            </div>
+            <div class="diagram-desc">Balancing deep technical mastery across AI and infrastructure with executive problem-solving.</div>
+          </div>
+          <div class="diagram-svg-wrap">
+            <svg viewBox="0 0 880 280" width="880" height="280" xmlns="http://www.w3.org/2000/svg">
+              <!-- Left: Category A Technical Skills -->
+              <g transform="translate(15, 15)">
+                <rect width="415" height="250" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" />
+                <rect width="415" height="36" rx="8" fill="#1d4ed8" />
+                <text x="207" y="24" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">CATEGORY A: TECHNICAL MASTERY (SKILLS 1–5)</text>
+
+                <g transform="translate(15, 50)">
+                  <text x="0" y="20" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">1. AI Engineering Fundamentals</text>
+                  <text x="15" y="36" fill="#cbd5e1" font-size="9" font-family="sans-serif">Python, LLM context windows, Top-p/k, RAG (LangChain/LangGraph), Evals</text>
+
+                  <text x="0" y="60" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">2. Enterprise System Design</text>
+                  <text x="15" y="76" fill="#cbd5e1" font-size="9" font-family="sans-serif">Reliable, scalable, cost-effective architectures, caching & circuit breakers</text>
+
+                  <text x="0" y="100" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">3. Multi-Silo Data Plumbing</text>
+                  <text x="15" y="116" fill="#cbd5e1" font-size="9" font-family="sans-serif">Ingesting PDFs, Excel, SAP CRM, SQL tables; RBAC access control & ETL</text>
+
+                  <text x="0" y="140" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">4. Deployment Inside Enterprise Constraints</text>
+                  <text x="15" y="156" fill="#cbd5e1" font-size="9" font-family="sans-serif">Air-gapped VPCs, Docker, K8s, Jenkins CI/CD, Terraform IaC, Vault secrets</text>
+
+                  <text x="0" y="180" fill="#93c5fd" font-size="11" font-weight="700" font-family="sans-serif">5. Rapid Prototyping (48h POCs)</text>
+                  <text x="15" y="196" fill="#cbd5e1" font-size="9" font-family="sans-serif">Build working MVP fast, validate value, and iterate on direct feedback</text>
+                </g>
+              </g>
+
+              <!-- Right: Category B Soft Skills -->
+              <g transform="translate(450, 15)">
+                <rect width="415" height="250" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" />
+                <rect width="415" height="36" rx="8" fill="#6d28d9" />
+                <text x="207" y="24" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle" font-family="sans-serif">CATEGORY B: STRATEGIC & SOFT SKILLS (SKILLS 6–8)</text>
+
+                <g transform="translate(15, 50)">
+                  <text x="0" y="25" fill="#c4b5fd" font-size="11" font-weight="700" font-family="sans-serif">6. Business Problem Solving</text>
+                  <text x="15" y="43" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Map the current process and shadow daily users</text>
+                  <text x="15" y="58" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Identify root bottlenecks & define measurable success</text>
+                  <text x="15" y="73" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Prioritize engineering tasks strictly by business value</text>
+
+                  <text x="0" y="105" fill="#c4b5fd" font-size="11" font-weight="700" font-family="sans-serif">7. Customer Communication & Dual Documentation</text>
+                  <text x="15" y="123" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Listen deeply and explain complex AI failure modes simply</text>
+                  <text x="15" y="138" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Keep diverse executive stakeholders aligned</text>
+                  <text x="15" y="153" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Author both the BRD (Business) and TDD (Technical Design)</text>
+
+                  <text x="0" y="185" fill="#c4b5fd" font-size="11" font-weight="700" font-family="sans-serif">8. End-to-End Ownership & Post-Live Support</text>
+                  <text x="15" y="203" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Own outcomes, unblock delivery, and adapt to change</text>
+                  <text x="15" y="218" fill="#cbd5e1" font-size="9.5" font-family="sans-serif">&bull; Post-Go-Live: Monitor failures, resolve exceptions, empower users</text>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <h2 id="tech-skills">2. Category A: Technical Skills Deep-Dive</h2>
+
+        <h3>Skill 1: AI Engineering Fundamentals</h3>
+        <p>An FDE commands the entire spectrum of machine learning and modern generative AI:</p>
+        <ul>
+          <li><strong>Deterministic Systems & Python:</strong> Combining rule-based logic for mathematical guarantees with probabilistic LLMs for cognitive reasoning.</li>
+          <li><strong>LLM Mechanics:</strong> Optimizing context window management, token consumption costs, temperature calibration, and sampling strategies (Top-p, Top-k).</li>
+          <li><strong>Advanced RAG & Agents:</strong> Implementing stateful multi-agent graphs using <strong>LangChain</strong> and <strong>LangGraph</strong>. Chunking unstructured enterprise documents, orchestrating semantic re-ranking, and enabling deterministic tool calling.</li>
+          <li><strong>Evaluation & Reliability:</strong> Deploying continuous automated evaluation pipelines (e.g. Promptfoo, DeepEval) tracking the RAG Triad: Context Relevance, Groundedness (Faithfulness), and Answer Relevance.</li>
+        </ul>
+
+        <h3>Skill 2: Enterprise System Design</h3>
+        <p>Prototyping ignores operational reality; production demands rigor. An FDE engineers solutions that scale sustainably within client infrastructure:</p>
+        <ul>
+          <li><strong>Low-Latency Streaming:</strong> Delivering First-Token-Time under 400ms via Server-Sent Events (SSE).</li>
+          <li><strong>Semantic Caching:</strong> Utilizing Redis or Milvus to cache previous question-answer pairs, cutting enterprise API inference bills by up to 60%.</li>
+          <li><strong>Circuit Breakers:</strong> Automatic fallback to local open-weights models (e.g. Llama-3-70B on vLLM) during cloud API rate limits.</li>
+        </ul>
+
+        <!-- Diagram 2: Production AI & Data Plumbing -->
+        <div class="diagram-container">
+          <div class="diagram-header">
+            <div class="diagram-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              Figure 2: Enterprise RAG Architecture & Multi-Silo Data Plumbing
+            </div>
+            <div class="diagram-desc">End-to-end data flow with OCR, vectorization, RBAC filters, LangGraph agent, and private LLM gateway.</div>
+          </div>
+          <div class="diagram-svg-wrap">
+            <svg viewBox="0 0 880 280" width="880" height="280" xmlns="http://www.w3.org/2000/svg">
+              <!-- Step 1: Enterprise Sources -->
+              <g transform="translate(15, 20)">
+                <rect width="130" height="230" rx="8" fill="#1e293b" stroke="#64748b" stroke-width="1.5" />
+                <text x="65" y="25" fill="#f8fafc" font-size="10" font-weight="700" text-anchor="middle" font-family="sans-serif">ENTERPRISE DATA</text>
+                
+                <rect x="15" y="45" width="100" height="30" rx="4" fill="#0f172a" stroke="#475569" />
+                <text x="65" y="64" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">PDF / Contracts</text>
+
+                <rect x="15" y="90" width="100" height="30" rx="4" fill="#0f172a" stroke="#475569" />
+                <text x="65" y="109" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">SAP S/4HANA</text>
+
+                <rect x="15" y="135" width="100" height="30" rx="4" fill="#0f172a" stroke="#475569" />
+                <text x="65" y="154" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">Salesforce CRM</text>
+
+                <rect x="15" y="180" width="100" height="30" rx="4" fill="#0f172a" stroke="#475569" />
+                <text x="65" y="199" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">SQL / Oracle</text>
+              </g>
+
+              <line x1="145" y1="135" x2="175" y2="135" stroke="#60a5fa" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Step 2: Data Plumbing Worker -->
+              <g transform="translate(180, 50)">
+                <rect width="130" height="170" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" />
+                <text x="65" y="25" fill="#60a5fa" font-size="10" font-weight="700" text-anchor="middle" font-family="sans-serif">DATA PLUMBING</text>
+                <text x="65" y="55" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Layout OCR</text>
+                <text x="65" y="75" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Deduplication</text>
+                <text x="65" y="95" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Normalization</text>
+                <text x="65" y="115" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Semantic Chunk</text>
+                <text x="65" y="145" fill="#38bdf8" font-size="9" font-weight="600" text-anchor="middle" font-family="sans-serif">Airflow / Kafka</text>
+              </g>
+
+              <line x1="310" y1="135" x2="340" y2="135" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Step 3: Vector Store + RBAC -->
+              <g transform="translate(345, 50)">
+                <rect width="140" height="170" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5" />
+                <text x="70" y="25" fill="#a78bfa" font-size="10" font-weight="700" text-anchor="middle" font-family="sans-serif">HYBRID VECTOR DB</text>
+                <text x="70" y="55" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Dense + BM25</text>
+                <text x="70" y="75" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Cohere Re-rank</text>
+                <rect x="15" y="95" width="110" height="35" rx="4" fill="#3b0764" stroke="#c084fc" />
+                <text x="70" y="112" fill="#e9d5ff" font-size="8.5" font-weight="700" text-anchor="middle" font-family="sans-serif">RBAC Security Filter</text>
+                <text x="70" y="124" fill="#cbd5e1" font-size="7.5" text-anchor="middle" font-family="sans-serif">Row-level clearance</text>
+                <text x="70" y="152" fill="#c084fc" font-size="9" font-weight="600" text-anchor="middle" font-family="sans-serif">Milvus / pgvector</text>
+              </g>
+
+              <line x1="485" y1="135" x2="515" y2="135" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Step 4: Stateful LangGraph Agent -->
+              <g transform="translate(520, 50)">
+                <rect width="150" height="170" rx="8" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" />
+                <text x="75" y="25" fill="#22d3ee" font-size="10" font-weight="700" text-anchor="middle" font-family="sans-serif">LANGGRAPH AGENTS</text>
+                <text x="75" y="55" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; State Management</text>
+                <text x="75" y="75" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Function Calling</text>
+                <text x="75" y="95" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Guardrail Filter</text>
+                <text x="75" y="115" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Self-Correction</text>
+                <text x="75" y="145" fill="#67e8f9" font-size="9" font-weight="600" text-anchor="middle" font-family="sans-serif">Stateful Execution</text>
+              </g>
+
+              <line x1="670" y1="135" x2="700" y2="135" stroke="#06b6d4" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Step 5: Private Air-gapped LLM -->
+              <g transform="translate(705, 50)">
+                <rect width="155" height="170" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.5" />
+                <text x="77" y="25" fill="#34d399" font-size="10" font-weight="800" text-anchor="middle" font-family="sans-serif">AIR-GAPPED LLM</text>
+                <text x="77" y="55" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Private Kubernetes</text>
+                <text x="77" y="75" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; vLLM / TensorRT</text>
+                <text x="77" y="95" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Zero Data Egress</text>
+                <text x="77" y="115" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; SOC2 / HIPAA Ready</text>
+                <text x="77" y="145" fill="#ffffff" font-size="9" font-weight="700" text-anchor="middle" font-family="sans-serif">Production Delivery</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <h3>Skill 3: Multi-Silo Data Plumbing & Integration</h3>
+        <p>
+          In enterprise reality, client data is never pristine. It is trapped in messy silos:
+        </p>
+        <ul>
+          <li><strong>Connect the Sources:</strong> Ingesting unstructured PDFs, Excel workbooks, SAP S/4HANA transactional tables, and Salesforce CRM records.</li>
+          <li><strong>Make Records Consistent:</strong> Applying OCR layout parsing, deduplicating records via fuzzy entity matching, and handling schema drift.</li>
+          <li><strong>Build Dependable Data Flows:</strong> Authoring reliable Apache Airflow or Kafka pipelines with automated dead-letter queues.</li>
+          <li><strong>Respect Data Access (RBAC/ABAC):</strong> Guaranteeing mathematically that users never receive search embeddings for files they lack clearance to read in source systems.</li>
+        </ul>
+
+        <h3>Skill 4: Deployment Inside Enterprise Constraints</h3>
+        <p>
+          Deploying software inside Fortune 500 banks or healthcare networks requires working within approved enterprise boundaries:
+        </p>
+        <ul>
+          <li><strong>Containerization:</strong> Multi-stage Docker builds running as non-root users on minimal, vulnerability-free Distroless images.</li>
+          <li><strong>Orchestration:</strong> Kubernetes Helm charts with Horizontal Pod Autoscaling (HPA) and pod affinity rules.</li>
+          <li><strong>CI/CD & IaC:</strong> Automated Jenkins/GitLab CI pipelines driving Terraform infrastructure deployment.</li>
+          <li><strong>API Gateway Patterns & Secrets:</strong> Traffic routing via Kong or Apigee with HashiCorp Vault secrets injection.</li>
+        </ul>
+
+        <h3>Skill 5: Rapid Prototyping (The 48-Hour POC)</h3>
+        <p>
+          Speed builds customer conviction. While legacy IT consultants take three months drafting feasibility reports, the FDE delivers a working prototype in 48 to 72 hours using sample data, exposing real edge cases before major capital allocation.
+        </p>
+
+        <h2 id="soft-skills">3. Category B: Strategic Soft Skills & Accountability</h2>
+        
+        <h3>Skill 6: Business Problem Solving</h3>
+        <p>
+          An FDE doesn't just ask "what do you want to build?"; they uncover the true operational pain point:
+        </p>
+        <ul>
+          <li><strong>Map the Current Process:</strong> Shadow desk workers and claims adjusters to witness actual day-to-day friction.</li>
+          <li><strong>Identify the True Bottleneck:</strong> Distinguish between minor cosmetic complaints and multi-million-pound systemic bottlenecks (the "5 Whys").</li>
+          <li><strong>Define Measurable Success:</strong> Establish concrete KPIs (e.g. <em>"Reduce claim triage from 45 minutes to 3.5 minutes while keeping precision &ge; 99%"</em>).</li>
+          <li><strong>Prioritize by Business Value:</strong> Refuse to build edge-case vanity features until the core high-value loop is verified.</li>
+        </ul>
+
+        <h3>Skill 7: Customer Communication & Dual-Track Documentation</h3>
+        <p>
+          The FDE serves as the cognitive translator between the C-suite and engineering squads. They author two foundational documents:
+        </p>
+        <ol>
+          <li><strong>The BRD (Business Requirements Document):</strong> Strategic business goals, user personas, MoSCoW priorities, and business acceptance criteria.</li>
+          <li><strong>The TDD (Technical Design Document):</strong> Architectural topology, API contracts, entity-relationship diagrams, latency SLAs, vector DB specs, and security posture.</li>
+        </ol>
+
+        <h3>Skill 8: End-to-End Ownership & Adaptability</h3>
+        <p>
+          The defining hallmark of an FDE is total accountability. They stay on the hook from kickoff to cutover, unblocking dependencies and resolving production blockers regardless of which team created them.
+        </p>
+
+        <h2 id="post-live">4. The Critical Post-Go-Live Phase</h2>
+        <p>The FDE's mission does not end at production cutover. The true test of enterprise resilience occurs during live operations:</p>
+
+        <!-- Diagram 3: Post-Go-Live Loop -->
+        <div class="diagram-container">
+          <div class="diagram-header">
+            <div class="diagram-title">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 10"></polyline></svg>
+              Figure 3: Post-Go-Live Operational Stabilization Loop
+            </div>
+            <div class="diagram-desc">Continuous telemetry monitoring, exception remediation, and business user enablement.</div>
+          </div>
+          <div class="diagram-svg-wrap">
+            <svg viewBox="0 0 860 140" width="860" height="140" xmlns="http://www.w3.org/2000/svg">
+              <!-- Box 1 -->
+              <g transform="translate(10, 20)">
+                <rect width="250" height="100" rx="8" fill="#1e293b" stroke="#3b82f6" stroke-width="2" />
+                <text x="125" y="30" fill="#60a5fa" font-size="11" font-weight="700" text-anchor="middle" font-family="sans-serif">1. MONITOR FAILURES & SLAS</text>
+                <text x="125" y="55" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; OpenTelemetry trace logging</text>
+                <text x="125" y="72" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Hallucination rate & guardrail trips</text>
+                <text x="125" y="89" fill="#93c5fd" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; P99 token latency alerts</text>
+              </g>
+
+              <line x1="260" y1="70" x2="300" y2="70" stroke="#3b82f6" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Box 2 -->
+              <g transform="translate(305, 20)">
+                <rect width="250" height="100" rx="8" fill="#1e293b" stroke="#8b5cf6" stroke-width="2" />
+                <text x="125" y="30" fill="#a78bfa" font-size="11" font-weight="700" text-anchor="middle" font-family="sans-serif">2. RESOLVE EXCEPTIONS</text>
+                <text x="125" y="55" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Triage dead-letter queue (DLQ)</text>
+                <text x="125" y="72" fill="#cbd5e1" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Fine-tune chunking & re-rankers</text>
+                <text x="125" y="89" fill="#c4b5fd" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Hotfix edge-case data schemas</text>
+              </g>
+
+              <line x1="555" y1="70" x2="595" y2="70" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arrow)" />
+
+              <!-- Box 3 -->
+              <g transform="translate(600, 20)">
+                <rect width="245" height="100" rx="8" fill="#065f46" stroke="#10b981" stroke-width="2" />
+                <text x="122" y="30" fill="#ffffff" font-size="11" font-weight="800" text-anchor="middle" font-family="sans-serif">3. SUPPORT & EMPOWER USERS</text>
+                <text x="122" y="55" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Conduct client hands-on training</text>
+                <text x="122" y="72" fill="#d1fae5" font-size="9" text-anchor="middle" font-family="sans-serif">&bull; Mentor internal client engineers</text>
+                <text x="122" y="89" fill="#ffffff" font-size="9" font-weight="700" text-anchor="middle" font-family="sans-serif">&bull; Drive permanent platform adoption</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Supporting Resources Box -->
+        <div class="callout callout-tip" style="margin-top: 3rem;">
+          <div class="callout-icon">📥</div>
+          <div class="callout-content">
+            <div class="callout-title">Supporting Resources & Implementation Downloads</div>
+            <ul>
+              <li><a href="templates/FDE_Technical_Design_Document_TDD_Template.md" download><strong>Download FDE Technical Design Document (TDD) Template (.md)</strong></a> — Complete blueprint for enterprise AI architectures.</li>
+              <li><a href="templates/BRD_Enterprise_Template.md" download><strong>Download Enterprise BRD Template (.md)</strong></a> — Dual-track business requirements companion.</li>
+              <li><a href="templates/Requirements_Traceability_Matrix_RTM_Template.csv" download><strong>Download RTM Matrix Template (.csv)</strong></a> — Full requirement-to-test traceability.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Article Navigation Footer -->
+      <nav class="article-nav-footer">
+        <a href="art-of-the-brd.html" class="article-nav-card prev">
+          <span class="nav-direction">&larr; Previous Article</span>
+          <span class="nav-target-title">The Art of the BRD: Requirements That Survive the Build</span>
+        </a>
+        <a href="prompt-to-prd.html" class="article-nav-card next">
+          <span class="nav-direction">Next Article &rarr;</span>
+          <span class="nav-target-title">From Prompt to PRD: AI-Assisted Requirements Engineering</span>
+        </a>
+      </nav>
+    </main>
+
+    <!-- Sticky Sidebar -->
+    <aside class="article-sidebar">
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line></svg>
+          Table of Contents
+        </div>
+        <ul class="toc-list">
+          <li><a href="#what-is-fde" class="toc-link">1. The FDE Role</a></li>
+          <li><a href="#tech-skills" class="toc-link">2. Technical Skills (1–5)</a></li>
+          <li><a href="#soft-skills" class="toc-link">3. Soft Skills (6–8)</a></li>
+          <li><a href="#post-live" class="toc-link">4. Post-Go-Live Support</a></li>
+        </ul>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          Article Metadata
+        </div>
+        <div class="sidebar-meta-list">
+          <div class="sidebar-meta-item">
+            <span class="sidebar-meta-label">Date of Publish</span>
+            <span class="sidebar-meta-val">09-Nov-2026</span>
+          </div>
+          <div class="sidebar-meta-item">
+            <span class="sidebar-meta-label">Required Read Time</span>
+            <span class="sidebar-meta-val">10 Minutes</span>
+          </div>
+          <div class="sidebar-meta-item">
+            <span class="sidebar-meta-label">Core Skill Involved</span>
+            <span class="sidebar-meta-val">AI Engineering & Delivery</span>
+          </div>
+          <div class="sidebar-meta-item">
+            <span class="sidebar-meta-label">Author</span>
+            <span class="sidebar-meta-val">Suresh Kemnaik</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="sidebar-widget-title">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          Quick Downloads
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.5rem;">
+          <a href="templates/FDE_Technical_Design_Document_TDD_Template.md" download class="toolkit-download-link" style="justify-content:flex-start;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+            FDE TDD Blueprint (.md)
+          </a>
+          <a href="templates/BRD_Enterprise_Template.md" download class="toolkit-download-link" style="justify-content:flex-start;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
+            BRD Template (.md)
+          </a>
+          <button onclick="window.print()" class="toolkit-download-link" style="justify-content:flex-start; background:transparent; cursor:pointer;">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            Print / Save to PDF
+          </button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-top">
+        <div class="brand-wrapper">
+          <div class="brand-avatar">SK</div>
+          <div class="brand-text">
+            <span class="brand-name">Suresh Kemnaik</span>
+            <span class="brand-role">Enterprise Product & AI Engineering</span>
+          </div>
+        </div>
+        <ul class="footer-nav">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="ba-practice-tools.html">BA Practice & Tools</a></li>
+          <li><a href="art-of-the-brd.html">Art of the BRD</a></li>
+          <li><a href="forward-deployed-engineer.html">Forward Deployed Engineer</a></li>
+          <li><a href="prompt-to-prd.html">Prompt to PRD</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Suresh Kemnaik. All rights reserved.</span>
+        <span>Version 2.4.0</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,8 @@
+11 Oct 2024
+
+The Art of the BRD: Requirements That Survive the Build
+
+A Business Requirements Document nobody reads is worse than no BRD at all. A practical guide to structuring BRDs for enterprise programmes — covering scope, assumptions, use cases, UML and the review process that catches gaps before development starts.
+
+- Suggest the points to consider while writing the BRD.
+- Process the steps and suggest the appropriate diagrams where required

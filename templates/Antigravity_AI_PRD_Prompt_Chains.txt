@@ -1,0 +1,98 @@
+================================================================================
+ANTIGRAVITY AI PROMPT CHAINS: FROM PROMPT TO PRD & SPRINT BACKLOG
+Author: Suresh Kemnaik | Domain: Enterprise AI & Requirements Engineering
+================================================================================
+
+PROMPT CHAIN OVERVIEW:
+This 5-stage sequential prompt chain guides Antigravity AI or any frontier LLM 
+to synthesize a comprehensive, enterprise-ready Product Requirements Document (PRD), 
+slice features according to INVEST, formulate Gherkin acceptance criteria, 
+estimate story points, and generate a sprint-ready Jira / Azure DevOps backlog.
+
+--------------------------------------------------------------------------------
+STAGE 1: STRATEGIC PRD FOUNDATION & PROBLEM FRAMING
+--------------------------------------------------------------------------------
+SYSTEM PROMPT:
+You are an elite Principal Business Analyst and Technical Product Manager with 15+ years 
+of experience delivering multi-million dollar platforms at top-tier financial and enterprise firms. 
+Your requirements are unambiguous, testable, strategically aligned, and eliminate technical debt upfront.
+
+USER PROMPT:
+Act as a Principal Product Architect. We are designing a new enterprise system: 
+"[INSERT SYSTEM NAME, e.g., Autonomous B2B Invoice Reconciliation & Dispute Resolution Engine]".
+
+Context & Business Need:
+- Current Pain Points: [INSERT PAIN POINTS, e.g., 25% of B2B invoices contain discrepancies in PO lines, pricing, or tax calculations. Accounts Payable teams spend 65 hours weekly manually cross-checking PDF invoices against SAP ERP and bank statements, causing payment penalties and strained vendor relationships.]
+- Target Users: [INSERT USERS, e.g., Enterprise AP Clerks, Finance Directors, External Suppliers]
+- Target Systems to Integrate: [INSERT INTEGRATIONS, e.g., SAP S/4HANA, Stripe B2B, Workday, Optical Character Recognition Engine]
+
+Please generate Section 1 and Section 2 of our Enterprise PRD:
+1. Executive Summary & Problem Framing (Root-cause analysis, As-Is vs To-Be business impact).
+2. Strategic Value Drivers & Quantifiable Target Metrics (e.g., Cycle time reduction %, Cost per transaction, Error rate reduction).
+3. Explicit Scope Boundaries: Exactly 5 In-Scope capabilities and 5 explicitly Out-of-Scope boundaries (to prevent scope creep).
+4. Persona & Journey Matrix: Key personas, primary job-to-be-done, key friction points, and success state.
+
+Format your output in clean, professional Markdown with tables where appropriate.
+
+--------------------------------------------------------------------------------
+STAGE 2: FEATURE DECOMPOSITION & GHERKIN ACCEPTANCE CRITERIA
+--------------------------------------------------------------------------------
+USER PROMPT:
+Based on the strategic PRD produced in Stage 1, decompose the core capabilities into:
+1. Three core Epics covering:
+   - Epic 1: Ingestion & Intelligent Parsing
+   - Epic 2: Matching Engine & Automated Reconciliation
+   - Epic 3: Dispute Workflow & Supplier Collaboration
+2. Break each Epic down into 2-3 granular Features.
+3. For each Feature, write at least one production-grade User Story adhering strictly to the INVEST criteria:
+   - "As a [User Persona], I want [Specific Capability], So that [Measurable Business Outcome]."
+4. Provide Acceptance Criteria in Gherkin (Given-When-Then) format for each story. Each story must have:
+   - Scenario 1: Happy Path (Standard successful operation)
+   - Scenario 2: Negative Path (Validation failure or business rule violation)
+   - Scenario 3: Boundary / Edge Case (Timeout, maximum payload, or format anomaly)
+
+--------------------------------------------------------------------------------
+STAGE 3: NON-FUNCTIONAL REQUIREMENTS & ENTERPRISE ARCHITECTURE GATES
+--------------------------------------------------------------------------------
+USER PROMPT:
+We now need to define the enterprise Non-Functional Requirements (NFRs) and integration constraints 
+for our system. Analyze the architecture and specify:
+1. Performance & Latency: Target p50, p95, and p99 response times, peak throughput (RPS), and database query latency budgets.
+2. Availability & Resiliency: High-availability SLA (e.g. 99.95%), RTO (Recovery Time Objective), and RPO (Recovery Point Objective).
+3. Security, Privacy & Compliance: Data at rest encryption (AES-256), TLS 1.3 in transit, Role-Based Access Control (RBAC), and regulatory adherence (GDPR, SOC 2 Type II, ISO 27001).
+4. System Integration Matrix:
+   Produce a table with: Source System, Target System, Protocol (REST/Webhook/Kafka/SFTP), Payload Format, Auth Mechanism, Frequency, and Circuit Breaker / Retry Policy.
+
+--------------------------------------------------------------------------------
+STAGE 4: PHASING, EFFORT ESTIMATION & DEPENDENCY GRAPH
+--------------------------------------------------------------------------------
+USER PROMPT:
+Act as an Agile Delivery Lead. Take the Epics, Features, and User Stories from Stage 2:
+1. Categorize each user story into release phases:
+   - Phase 1: MVP (Minimum Viable Product - Core value validation)
+   - Phase 2: Scale & Automation (Advanced rules, self-healing, notifications)
+   - Phase 3: Enterprise Hardening & Predictive Insights
+2. Assign Story Points using the Modified Fibonacci sequence (1, 2, 3, 5, 8, 13) with clear rationale for Complexity, Uncertainty, and Effort.
+3. Identify Critical Path Dependencies (e.g., Story B cannot start before Story A API contract is baselined).
+4. Outline a 3-Sprint delivery plan assuming a squad velocity of 30 story points per 2-week sprint.
+
+--------------------------------------------------------------------------------
+STAGE 5: SPRINT-READY JIRA / AZURE DEVOPS BACKLOG EXPORT
+--------------------------------------------------------------------------------
+USER PROMPT:
+Format the entire sprint backlog into a clean CSV table and Markdown backlog that can be imported 
+directly into Jira Software or Azure DevOps Boards. 
+
+Columns required:
+- Issue Key (e.g., INV-101)
+- Issue Type (Epic / Story / Task / Enabler)
+- Summary / Title
+- Description (User story format)
+- Story Points
+- Priority (Highest / High / Medium / Low)
+- Sprint Assignment (Sprint 1 / Sprint 2 / Sprint 3 / Backlog)
+- Acceptance Criteria (Gherkin summary)
+- Definition of Ready Checklist (All 5 items checked)
+
+Ensure the CSV output conforms to standard RFC 4180 format with proper quoting for text fields.
+

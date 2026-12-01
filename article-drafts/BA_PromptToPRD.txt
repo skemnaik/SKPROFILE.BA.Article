@@ -1,0 +1,12 @@
+01 Feb 2025
+From Prompt to PRD: AI-Assisted Requirements Engineering
+
+Buid this article based on following topics:
+
+A step-by-step walkthrough of using Antigravity AI to generate a Product Requirements Document, 
+Break it into phases, Assign effort estimates and produce a sprint-ready backlog.
+
+-Suggest appropriate example with prompts to generate above deliveribles.
+-Use the diagrams to explain more information.
+-Suggest the tools that can help to achive complete sprint and management of development tasks.
+

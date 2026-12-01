@@ -1,0 +1,47 @@
+09-Nov-2026
+
+Forward Deployed Engineer - Required 8 important skills as below
+
+A - Technical Skills:
+1. AI Engineering Fundamentals - Python & rule based System, LLM (Context window, Top L N) & RAG (Langchain, Langgraph), Eval and Reliability, Deployment and Monitoring, Tool calling and Agents, Classical ML and DL
+
+2. System Design - Things you need to make your prototype work on customer systems in reliable, scalable, cost-effective way.
+
+3. Data Plumbing / Integration - Enterprise may be using PDF, Excel, SAP CRM sytem, some other database. So retrieving the information and summarising it to one place.
+ -Connect the sources
+ -Make records consistent
+ -Build dependable data flows
+ -Respect data access
+
+4. Deployment inside enterprise constraints - Make the solution work within the customer's operating environment.
+-work withing approved infrastructure
+-Apply enterprise access controls
+-support governance
+-Roll out safely
+-Sub Skills (Containerization docker, Orchestration Kubernetes, CI CD jenkis, Infrastructure as Code, API Gateway patterns, Secrets management)
+
+5. Rapid prototyping - Build a small working version and learn quickly from customer feedback.
+
+B - Soft Skills:
+6. Business problem solving - Understand the business problem before deciding what to build.
+-Map the current process
+-Identify the real bottleneck
+-Define measurable success
+-Prioritize by business value
+
+7. Customer Communication - Create shared understanding through conversations and clear documentation.
+-Listen and explain clearly
+-Keep stakeholders aligned
+-Write the BRD
+-Write the TDD
+
+8. End-to-end ownership and adaptability - Stay accountable for a working solution as the situation changes.
+-Own the outcome
+-Keep delivery moving
+-Learn and adapt quickly
+-Support lasting adoption
+
+After go-live
+-Monitor failures
+-Resolve exceptions
+-Support the users
